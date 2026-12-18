@@ -1,0 +1,301 @@
+{
+ "summary": [
+  {
+   "fold": 0,
+   "n_rules": 4,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 4,
+   "f1_all": 0.723404255319149
+  },
+  {
+   "fold": 1,
+   "n_rules": 4,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 4,
+   "f1_all": 0.6740331491712708
+  },
+  {
+   "fold": 2,
+   "n_rules": 4,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 1,
+   "ranked_useful": 3,
+   "f1_all": 0.7486033519553073
+  },
+  {
+   "fold": 3,
+   "n_rules": 4,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 1,
+   "ranked_useful": 3,
+   "f1_all": 0.7634408602150538
+  },
+  {
+   "fold": 4,
+   "n_rules": 3,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 3,
+   "f1_all": 0.7272727272727273
+  }
+ ],
+ "curves": [
+  {
+   "fold": 0,
+   "k": 1,
+   "prec": 0.8253968253968254,
+   "rec": 0.52,
+   "f1": 0.6380368098159509,
+   "new_test_malware": 52
+  },
+  {
+   "fold": 0,
+   "k": 2,
+   "prec": 0.810126582278481,
+   "rec": 0.64,
+   "f1": 0.7150837988826816,
+   "new_test_malware": 12
+  },
+  {
+   "fold": 0,
+   "k": 3,
+   "prec": 0.7816091954022989,
+   "rec": 0.68,
+   "f1": 0.7272727272727273,
+   "new_test_malware": 4
+  },
+  {
+   "fold": 0,
+   "k": 4,
+   "prec": 0.7727272727272727,
+   "rec": 0.68,
+   "f1": 0.723404255319149,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 1,
+   "prec": 0.7419354838709677,
+   "rec": 0.46464646464646464,
+   "f1": 0.5714285714285714,
+   "new_test_malware": 46
+  },
+  {
+   "fold": 1,
+   "k": 2,
+   "prec": 0.7564102564102564,
+   "rec": 0.5959595959595959,
+   "f1": 0.6666666666666666,
+   "new_test_malware": 13
+  },
+  {
+   "fold": 1,
+   "k": 3,
+   "prec": 0.75,
+   "rec": 0.6060606060606061,
+   "f1": 0.6703910614525139,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 1,
+   "k": 4,
+   "prec": 0.7439024390243902,
+   "rec": 0.6161616161616161,
+   "f1": 0.6740331491712708,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 2,
+   "k": 1,
+   "prec": 0.8620689655172413,
+   "rec": 0.5050505050505051,
+   "f1": 0.6369426751592356,
+   "new_test_malware": 50
+  },
+  {
+   "fold": 2,
+   "k": 2,
+   "prec": 0.855072463768116,
+   "rec": 0.5959595959595959,
+   "f1": 0.7023809523809523,
+   "new_test_malware": 9
+  },
+  {
+   "fold": 2,
+   "k": 3,
+   "prec": 0.8378378378378378,
+   "rec": 0.6262626262626263,
+   "f1": 0.7167630057803468,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 3,
+   "k": 1,
+   "prec": 0.8548387096774194,
+   "rec": 0.53,
+   "f1": 0.654320987654321,
+   "new_test_malware": 53
+  },
+  {
+   "fold": 3,
+   "k": 2,
+   "prec": 0.8461538461538461,
+   "rec": 0.66,
+   "f1": 0.7415730337078652,
+   "new_test_malware": 13
+  },
+  {
+   "fold": 3,
+   "k": 3,
+   "prec": 0.8414634146341463,
+   "rec": 0.69,
+   "f1": 0.7582417582417582,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 4,
+   "k": 1,
+   "prec": 0.8115942028985508,
+   "rec": 0.5656565656565656,
+   "f1": 0.6666666666666666,
+   "new_test_malware": 56
+  },
+  {
+   "fold": 4,
+   "k": 2,
+   "prec": 0.8289473684210527,
+   "rec": 0.6363636363636364,
+   "f1": 0.72,
+   "new_test_malware": 7
+  },
+  {
+   "fold": 4,
+   "k": 3,
+   "prec": 0.8311688311688312,
+   "rec": 0.6464646464646465,
+   "f1": 0.7272727272727273,
+   "new_test_malware": 1
+  }
+ ],
+ "ranked": {
+  "0": [
+   {
+    "rank": 1,
+    "rule": "∃ran.∃createdFile.PublicUserDataFile",
+    "train_prec": 0.817,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃ran.∃performedAction.LibraryHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.874,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+    "train_prec": 0.895,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃ran.∃openedFile.PublicUserDataFile",
+    "train_prec": 0.873,
+    "new_train_malware": null
+   }
+  ],
+  "1": [
+   {
+    "rank": 1,
+    "rule": "∃ran.∃createdFile.PublicUserDataFile",
+    "train_prec": 0.837,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃ran.∃performedAction.LibraryHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.889,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃ran.∃performedAction.ThreadHandling",
+    "train_prec": 0.859,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃ran.∃openedFile.PublicUserDataFile",
+    "train_prec": 0.864,
+    "new_train_malware": null
+   }
+  ],
+  "2": [
+   {
+    "rank": 1,
+    "rule": "∃ran.∃createdFile.PublicUserDataFile",
+    "train_prec": 0.809,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃ran.∃performedAction.LibraryHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.849,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃openedFile.PublicUserDataFile",
+    "train_prec": 0.852,
+    "new_train_malware": null
+   }
+  ],
+  "3": [
+   {
+    "rank": 1,
+    "rule": "∃ran.∃createdFile.PublicUserDataFile",
+    "train_prec": 0.81,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃ran.∃performedAction.LibraryHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.859,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃openedFile.PublicUserDataFile",
+    "train_prec": 0.845,
+    "new_train_malware": null
+   }
+  ],
+  "4": [
+   {
+    "rank": 1,
+    "rule": "∃ran.∃createdFile.PublicUserDataFile",
+    "train_prec": 0.82,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃ran.∃performedAction.LibraryHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.848,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃openedFile.PublicUserDataFile",
+    "train_prec": 0.839,
+    "new_train_malware": null
+   }
+  ]
+ }
+}

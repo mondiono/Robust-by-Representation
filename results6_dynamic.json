@@ -1,0 +1,6418 @@
+{
+ "results": [
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.6,
+   "n_rules": 4,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.7727272727272727,
+   "rec": 0.68,
+   "f1": 0.723404255319149,
+   "fid_acc": 0.7277486910994765,
+   "fid_f1": 0.723404255319149,
+   "prec_vs_model": 0.7727272727272727,
+   "f1_swap": 0.723404255319149,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7168403870491158,
+   "stab_dropout30": 0.9866827478767778
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.7,
+   "n_rules": 4,
+   "lits": 1.75,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling"
+    ]
+   ],
+   "prec": 0.7906976744186046,
+   "rec": 0.68,
+   "f1": 0.7311827956989247,
+   "fid_acc": 0.7382198952879581,
+   "fid_f1": 0.7311827956989247,
+   "prec_vs_model": 0.7906976744186046,
+   "f1_swap": 0.7311827956989246,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7246322230997926,
+   "stab_dropout30": 0.9799211015628925
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.8,
+   "n_rules": 5,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8333333333333334,
+   "rec": 0.6,
+   "f1": 0.6976744186046512,
+   "fid_acc": 0.7277486910994765,
+   "fid_f1": 0.6976744186046512,
+   "prec_vs_model": 0.8333333333333334,
+   "f1_swap": 0.6976744186046512,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.6477617788226074,
+   "stab_dropout30": 0.9608143399810065
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.85,
+   "n_rules": 7,
+   "lits": 2.4285714285714284,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.WindowHandling",
+     "∃ran.∃createdFile.SystemCoreFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8253968253968254,
+   "rec": 0.52,
+   "f1": 0.6380368098159509,
+   "fid_acc": 0.6910994764397905,
+   "fid_f1": 0.6380368098159509,
+   "prec_vs_model": 0.8253968253968254,
+   "f1_swap": 0.6380368098159509,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.605940044839249,
+   "stab_dropout30": 0.954163148711021
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.9,
+   "n_rules": 3,
+   "lits": 3.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.8620689655172413,
+   "rec": 0.25,
+   "f1": 0.3875968992248062,
+   "fid_acc": 0.5863874345549738,
+   "fid_f1": 0.3875968992248062,
+   "prec_vs_model": 0.8620689655172413,
+   "f1_swap": 0.3875968992248062,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.36394378306878306,
+   "stab_dropout30": 0.993939393939394
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "theta": 0.95,
+   "n_rules": 3,
+   "lits": 3.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.UserDataFile"
+    ]
+   ],
+   "prec": 0.8333333333333334,
+   "rec": 0.15,
+   "f1": 0.2542372881355932,
+   "fid_acc": 0.5392670157068062,
+   "fid_f1": 0.2542372881355932,
+   "prec_vs_model": 0.8333333333333334,
+   "f1_swap": 0.2542372881355932,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.24069162000196484,
+   "stab_dropout30": 1.0
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.6,
+   "n_rules": 13,
+   "lits": 1.4615384615384615,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.CreateProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ]
+   ],
+   "prec": 0.77,
+   "rec": 0.77,
+   "f1": 0.77,
+   "fid_acc": 0.7591623036649214,
+   "fid_f1": 0.77,
+   "prec_vs_model": 0.77,
+   "f1_swap": 0.7222073685692846,
+   "stab_swap": 0.349856064825363,
+   "f1_dropout30": 0.7538681822186977,
+   "stab_dropout30": 0.9561706112505198
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.7,
+   "n_rules": 14,
+   "lits": 1.7142857142857142,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.WriteToFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent"
+    ]
+   ],
+   "prec": 0.7857142857142857,
+   "rec": 0.66,
+   "f1": 0.717391304347826,
+   "fid_acc": 0.7277486910994765,
+   "fid_f1": 0.717391304347826,
+   "prec_vs_model": 0.7857142857142857,
+   "f1_swap": 0.7404619180127728,
+   "stab_swap": 0.3184307100026797,
+   "f1_dropout30": 0.7032768361581919,
+   "stab_dropout30": 0.9556126246256186
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.8,
+   "n_rules": 13,
+   "lits": 1.7692307692307692,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.WriteToFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.8208955223880597,
+   "rec": 0.55,
+   "f1": 0.6586826347305389,
+   "fid_acc": 0.7015706806282722,
+   "fid_f1": 0.6586826347305389,
+   "prec_vs_model": 0.8208955223880597,
+   "f1_swap": 0.681750768674263,
+   "stab_swap": 0.35216374857226107,
+   "f1_dropout30": 0.6095911949685534,
+   "stab_dropout30": 0.9544398148148149
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.85,
+   "n_rules": 15,
+   "lits": 2.4,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.8947368421052632,
+   "rec": 0.51,
+   "f1": 0.6496815286624203,
+   "fid_acc": 0.7120418848167539,
+   "fid_f1": 0.6496815286624203,
+   "prec_vs_model": 0.8947368421052632,
+   "f1_swap": 0.6321100006011308,
+   "stab_swap": 0.245723920969019,
+   "f1_dropout30": 0.5780434481804345,
+   "stab_dropout30": 0.954068234503017
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.9,
+   "n_rules": 13,
+   "lits": 2.4615384615384617,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.8604651162790697,
+   "rec": 0.37,
+   "f1": 0.5174825174825175,
+   "fid_acc": 0.6387434554973822,
+   "fid_f1": 0.5174825174825175,
+   "prec_vs_model": 0.8604651162790697,
+   "f1_swap": 0.44695689220834023,
+   "stab_swap": 0.38862897985704997,
+   "f1_dropout30": 0.45875176889669644,
+   "stab_dropout30": 0.9585838905454654
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "theta": 0.95,
+   "n_rules": 7,
+   "lits": 1.8571428571428572,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateWindows"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ]
+   ],
+   "prec": 0.8076923076923077,
+   "rec": 0.21,
+   "f1": 0.3333333333333333,
+   "fid_acc": 0.5602094240837696,
+   "fid_f1": 0.3333333333333333,
+   "prec_vs_model": 0.8076923076923077,
+   "f1_swap": 0.40093066211992046,
+   "stab_swap": 0.011538461538461539,
+   "f1_dropout30": 0.29909484454939,
+   "stab_dropout30": 0.9816964797614953
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.6,
+   "n_rules": 15,
+   "lits": 1.6666666666666667,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.CreateDirectory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.CreateProcessAsUser",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ]
+   ],
+   "prec": 0.7641509433962265,
+   "rec": 0.81,
+   "f1": 0.7864077669902912,
+   "fid_acc": 0.7696335078534031,
+   "fid_f1": 0.7864077669902912,
+   "prec_vs_model": 0.7641509433962265,
+   "f1_swap": 0.7310464207642166,
+   "stab_swap": 0.3171094763037427,
+   "f1_dropout30": 0.7661361052602976,
+   "stab_dropout30": 0.9183235995735997
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.7,
+   "n_rules": 16,
+   "lits": 1.8125,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.WriteToFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.CreateProcessAsUser",
+     "∃ran.∃performedAction.CreateRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.7926829268292683,
+   "rec": 0.65,
+   "f1": 0.7142857142857143,
+   "fid_acc": 0.7277486910994765,
+   "fid_f1": 0.7142857142857143,
+   "prec_vs_model": 0.7926829268292683,
+   "f1_swap": 0.7413389481615026,
+   "stab_swap": 0.22513557798346795,
+   "f1_dropout30": 0.6832039636663914,
+   "stab_dropout30": 0.9112498126632013
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.8,
+   "n_rules": 16,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃performedAction.CreateDirectory",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.CreateMutex"
+    ],
+    [
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.ReadFromFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ]
+   ],
+   "prec": 0.7878787878787878,
+   "rec": 0.52,
+   "f1": 0.6265060240963856,
+   "fid_acc": 0.675392670157068,
+   "fid_f1": 0.6265060240963856,
+   "prec_vs_model": 0.7878787878787878,
+   "f1_swap": 0.6034834352956909,
+   "stab_swap": 0.3951041617708284,
+   "f1_dropout30": 0.6034341208808116,
+   "stab_dropout30": 0.9086563402941948
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.85,
+   "n_rules": 19,
+   "lits": 2.3157894736842106,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ]
+   ],
+   "prec": 0.864406779661017,
+   "rec": 0.51,
+   "f1": 0.6415094339622641,
+   "fid_acc": 0.7015706806282722,
+   "fid_f1": 0.6415094339622641,
+   "prec_vs_model": 0.864406779661017,
+   "f1_swap": 0.5517740049107412,
+   "stab_swap": 0.28440329218106997,
+   "f1_dropout30": 0.5828997549802919,
+   "stab_dropout30": 0.8997079639936784
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.9,
+   "n_rules": 16,
+   "lits": 2.3125,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.8979591836734694,
+   "rec": 0.44,
+   "f1": 0.5906040268456376,
+   "fid_acc": 0.680628272251309,
+   "fid_f1": 0.5906040268456376,
+   "prec_vs_model": 0.8979591836734694,
+   "f1_swap": 0.5006855740780832,
+   "stab_swap": 0.3615465568382235,
+   "f1_dropout30": 0.5095070448200709,
+   "stab_dropout30": 0.953994708994709
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "theta": 0.95,
+   "n_rules": 12,
+   "lits": 2.1666666666666665,
+   "rules": [
+    [
+     "∃ran.∃performedAction.SetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ]
+   ],
+   "prec": 0.868421052631579,
+   "rec": 0.33,
+   "f1": 0.4782608695652174,
+   "fid_acc": 0.6230366492146597,
+   "fid_f1": 0.4782608695652174,
+   "prec_vs_model": 0.868421052631579,
+   "f1_swap": 0.5157180339320495,
+   "stab_swap": 0.174255082149819,
+   "f1_dropout30": 0.4342576163471686,
+   "stab_dropout30": 0.9499433106575964
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.6,
+   "n_rules": 4,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling"
+    ]
+   ],
+   "prec": 0.7439024390243902,
+   "rec": 0.6161616161616161,
+   "f1": 0.6740331491712708,
+   "fid_acc": 0.6878306878306878,
+   "fid_f1": 0.6740331491712708,
+   "prec_vs_model": 0.7439024390243902,
+   "f1_swap": 0.6740331491712709,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.651493990181141,
+   "stab_dropout30": 0.9799463937621832
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.7,
+   "n_rules": 4,
+   "lits": 1.75,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.7439024390243902,
+   "rec": 0.6161616161616161,
+   "f1": 0.6740331491712708,
+   "fid_acc": 0.6878306878306878,
+   "fid_f1": 0.6740331491712708,
+   "prec_vs_model": 0.7439024390243902,
+   "f1_swap": 0.6740331491712709,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.651493990181141,
+   "stab_dropout30": 0.9779396407685882
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.8,
+   "n_rules": 6,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.SystemCoreFile",
+     "∃ran.∃performedAction.WindowHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃hadChild.Process"
+    ]
+   ],
+   "prec": 0.7678571428571429,
+   "rec": 0.43434343434343436,
+   "f1": 0.5548387096774193,
+   "fid_acc": 0.6349206349206349,
+   "fid_f1": 0.5548387096774193,
+   "prec_vs_model": 0.7678571428571429,
+   "f1_swap": 0.5548387096774193,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.5501974687794711,
+   "stab_dropout30": 0.9863112119493289
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.85,
+   "n_rules": 6,
+   "lits": 2.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.SystemCoreFile",
+     "∃ran.∃performedAction.WindowHandling",
+     "∃ran.∃performedAction.ThreadHandling"
+    ]
+   ],
+   "prec": 0.717948717948718,
+   "rec": 0.2828282828282828,
+   "f1": 0.4057971014492754,
+   "fid_acc": 0.5661375661375662,
+   "fid_f1": 0.4057971014492754,
+   "prec_vs_model": 0.717948717948718,
+   "f1_swap": 0.4057971014492754,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.4058608844997853,
+   "stab_dropout30": 0.9567166372721928
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.9,
+   "n_rules": 5,
+   "lits": 3.4,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃hadChild.Process"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃createdFile.SystemCoreFile",
+     "∃ran.∃performedAction.ServiceHandling"
+    ]
+   ],
+   "prec": 0.8620689655172413,
+   "rec": 0.25252525252525254,
+   "f1": 0.390625,
+   "fid_acc": 0.5873015873015873,
+   "fid_f1": 0.390625,
+   "prec_vs_model": 0.8620689655172413,
+   "f1_swap": 0.390625,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.360187428971064,
+   "stab_dropout30": 0.9751866490996925
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "theta": 0.95,
+   "n_rules": 2,
+   "lits": 3.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.DirectoryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.5833333333333334,
+   "rec": 0.0707070707070707,
+   "f1": 0.12612612612612611,
+   "fid_acc": 0.48677248677248675,
+   "fid_f1": 0.12612612612612611,
+   "prec_vs_model": 0.5833333333333334,
+   "f1_swap": 0.12612612612612611,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.10998568766152865,
+   "stab_dropout30": 0.9388888888888888
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.6,
+   "n_rules": 10,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.7362637362637363,
+   "rec": 0.6767676767676768,
+   "f1": 0.7052631578947368,
+   "fid_acc": 0.7037037037037037,
+   "fid_f1": 0.7052631578947368,
+   "prec_vs_model": 0.7362637362637363,
+   "f1_swap": 0.7206763608768357,
+   "stab_swap": 0.39946227349212426,
+   "f1_dropout30": 0.6821048837628402,
+   "stab_dropout30": 0.9349562690134725
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.9,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.CreateFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.DiskManagement",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ]
+   ],
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "f1": 0.6885245901639344,
+   "fid_acc": 0.6984126984126984,
+   "fid_f1": 0.6885245901639344,
+   "prec_vs_model": 0.75,
+   "f1_swap": 0.7208852688304743,
+   "stab_swap": 0.4519276408293306,
+   "f1_dropout30": 0.6474652636090618,
+   "stab_dropout30": 0.9364151118537083
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.8,
+   "n_rules": 14,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.DirectoryHandling"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateFile"
+    ]
+   ],
+   "prec": 0.7837837837837838,
+   "rec": 0.5858585858585859,
+   "f1": 0.6705202312138728,
+   "fid_acc": 0.6984126984126984,
+   "fid_f1": 0.6705202312138728,
+   "prec_vs_model": 0.7837837837837838,
+   "f1_swap": 0.6759034374381153,
+   "stab_swap": 0.1734863007363007,
+   "f1_dropout30": 0.6220502867761669,
+   "stab_dropout30": 0.9320853880419099
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.85,
+   "n_rules": 12,
+   "lits": 2.1666666666666665,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.8,
+   "rec": 0.32323232323232326,
+   "f1": 0.460431654676259,
+   "fid_acc": 0.6031746031746031,
+   "fid_f1": 0.460431654676259,
+   "prec_vs_model": 0.8,
+   "f1_swap": 0.5885753331885657,
+   "stab_swap": 0.35876555807508187,
+   "f1_dropout30": 0.4350218603949947,
+   "stab_dropout30": 0.914176245210728
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.9,
+   "n_rules": 9,
+   "lits": 2.2222222222222223,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent",
+     "∃ran.∃performedAction.FindWindow"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.8064516129032258,
+   "rec": 0.25252525252525254,
+   "f1": 0.38461538461538464,
+   "fid_acc": 0.5767195767195767,
+   "fid_f1": 0.38461538461538464,
+   "prec_vs_model": 0.8064516129032258,
+   "f1_swap": 0.5348085745326706,
+   "stab_swap": 0.004166666666666667,
+   "f1_dropout30": 0.2896631959035657,
+   "stab_dropout30": 0.9462962962962962
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "theta": 0.95,
+   "n_rules": 10,
+   "lits": 2.7,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃accessedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.FindWindow"
+    ]
+   ],
+   "prec": 0.84375,
+   "rec": 0.2727272727272727,
+   "f1": 0.4122137404580153,
+   "fid_acc": 0.5925925925925926,
+   "fid_f1": 0.4122137404580153,
+   "prec_vs_model": 0.84375,
+   "f1_swap": 0.42380204241948155,
+   "stab_swap": 0.0,
+   "f1_dropout30": 0.30469708544574853,
+   "stab_dropout30": 0.9394783254432376
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.6,
+   "n_rules": 11,
+   "lits": 1.7272727272727273,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.OpenMutex",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ]
+   ],
+   "prec": 0.75,
+   "rec": 0.6666666666666666,
+   "f1": 0.7058823529411765,
+   "fid_acc": 0.708994708994709,
+   "fid_f1": 0.7058823529411765,
+   "prec_vs_model": 0.75,
+   "f1_swap": 0.7200699738975324,
+   "stab_swap": 0.4319021046293774,
+   "f1_dropout30": 0.6823858363076091,
+   "stab_dropout30": 0.917550953016172
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.9,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.CreateFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ]
+   ],
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "f1": 0.6885245901639344,
+   "fid_acc": 0.6984126984126984,
+   "fid_f1": 0.6885245901639344,
+   "prec_vs_model": 0.75,
+   "f1_swap": 0.7180870936942174,
+   "stab_swap": 0.4701647445119028,
+   "f1_dropout30": 0.6474652636090618,
+   "stab_dropout30": 0.9364151118537083
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.8,
+   "n_rules": 15,
+   "lits": 1.9333333333333333,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.ModifyProcessVirtualMemoryProtection"
+    ]
+   ],
+   "prec": 0.8,
+   "rec": 0.6060606060606061,
+   "f1": 0.6896551724137931,
+   "fid_acc": 0.7142857142857143,
+   "fid_f1": 0.6896551724137931,
+   "prec_vs_model": 0.8,
+   "f1_swap": 0.6727262935565381,
+   "stab_swap": 0.15409853059637899,
+   "f1_dropout30": 0.6365093022095865,
+   "stab_dropout30": 0.9133085382301068
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.85,
+   "n_rules": 16,
+   "lits": 2.25,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.ModifyProcessVirtualMemoryProtection"
+    ],
+    [
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ]
+   ],
+   "prec": 0.8363636363636363,
+   "rec": 0.46464646464646464,
+   "f1": 0.5974025974025974,
+   "fid_acc": 0.671957671957672,
+   "fid_f1": 0.5974025974025974,
+   "prec_vs_model": 0.8363636363636363,
+   "f1_swap": 0.5349677999171679,
+   "stab_swap": 0.10476794412278283,
+   "f1_dropout30": 0.5152681693142754,
+   "stab_dropout30": 0.909533911030299
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.9,
+   "n_rules": 13,
+   "lits": 2.3076923076923075,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.FindWindow"
+    ]
+   ],
+   "prec": 0.8157894736842105,
+   "rec": 0.31313131313131315,
+   "f1": 0.45255474452554745,
+   "fid_acc": 0.6031746031746031,
+   "fid_f1": 0.45255474452554745,
+   "prec_vs_model": 0.8157894736842105,
+   "f1_swap": 0.4397739314729778,
+   "stab_swap": 0.03580526227585051,
+   "f1_dropout30": 0.320734908136483,
+   "stab_dropout30": 0.9504255808603633
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "theta": 0.95,
+   "n_rules": 12,
+   "lits": 2.3333333333333335,
+   "rules": [
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ]
+   ],
+   "prec": 0.7931034482758621,
+   "rec": 0.23232323232323232,
+   "f1": 0.359375,
+   "fid_acc": 0.5661375661375662,
+   "fid_f1": 0.359375,
+   "prec_vs_model": 0.7931034482758621,
+   "f1_swap": 0.457422999492992,
+   "stab_swap": 0.0997260015117158,
+   "f1_dropout30": 0.2418524206183008,
+   "stab_dropout30": 0.9685185185185184
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.6,
+   "n_rules": 4,
+   "lits": 1.25,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.8375,
+   "rec": 0.6767676767676768,
+   "f1": 0.7486033519553073,
+   "fid_acc": 0.7619047619047619,
+   "fid_f1": 0.7486033519553073,
+   "prec_vs_model": 0.8375,
+   "f1_swap": 0.7486033519553073,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7289749690975355,
+   "stab_dropout30": 0.9834622167955501
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.7,
+   "n_rules": 4,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.8513513513513513,
+   "rec": 0.6363636363636364,
+   "f1": 0.7283236994219653,
+   "fid_acc": 0.7513227513227513,
+   "fid_f1": 0.7283236994219653,
+   "prec_vs_model": 0.8513513513513513,
+   "f1_swap": 0.7283236994219653,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.6920135632349759,
+   "stab_dropout30": 0.9516468374000134
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.8,
+   "n_rules": 4,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8507462686567164,
+   "rec": 0.5757575757575758,
+   "f1": 0.6867469879518072,
+   "fid_acc": 0.7248677248677249,
+   "fid_f1": 0.6867469879518072,
+   "prec_vs_model": 0.8507462686567164,
+   "f1_swap": 0.6867469879518072,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.6471698113207546,
+   "stab_dropout30": 0.9531446540880504
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.85,
+   "n_rules": 4,
+   "lits": 2.25,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8596491228070176,
+   "rec": 0.494949494949495,
+   "f1": 0.6282051282051282,
+   "fid_acc": 0.6931216931216931,
+   "fid_f1": 0.6282051282051282,
+   "prec_vs_model": 0.8596491228070176,
+   "f1_swap": 0.6282051282051282,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.573993993993994,
+   "stab_dropout30": 0.9941860465116279
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.9,
+   "n_rules": 5,
+   "lits": 3.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.DirectoryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.DiskManagement",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ]
+   ],
+   "prec": 0.9024390243902439,
+   "rec": 0.37373737373737376,
+   "f1": 0.5285714285714286,
+   "fid_acc": 0.6507936507936508,
+   "fid_f1": 0.5285714285714286,
+   "prec_vs_model": 0.9024390243902439,
+   "f1_swap": 0.5285714285714286,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.4814995043705506,
+   "stab_dropout30": 0.9742238562091504
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "theta": 0.95,
+   "n_rules": 2,
+   "lits": 3.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ]
+   ],
+   "prec": 0.9166666666666666,
+   "rec": 0.1111111111111111,
+   "f1": 0.1981981981981982,
+   "fid_acc": 0.5291005291005291,
+   "fid_f1": 0.1981981981981982,
+   "prec_vs_model": 0.9166666666666666,
+   "f1_swap": 0.1981981981981982,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.18171799823175971,
+   "stab_dropout30": 1.0
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.6,
+   "n_rules": 11,
+   "lits": 1.7272727272727273,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ]
+   ],
+   "prec": 0.8045977011494253,
+   "rec": 0.7070707070707071,
+   "f1": 0.7526881720430108,
+   "fid_acc": 0.7566137566137566,
+   "fid_f1": 0.7526881720430108,
+   "prec_vs_model": 0.8045977011494253,
+   "f1_swap": 0.6994624846366877,
+   "stab_swap": 0.3813341148495975,
+   "f1_dropout30": 0.7067100079480536,
+   "stab_dropout30": 0.9152092727776194
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory"
+    ]
+   ],
+   "prec": 0.8024691358024691,
+   "rec": 0.6565656565656566,
+   "f1": 0.7222222222222222,
+   "fid_acc": 0.7354497354497355,
+   "fid_f1": 0.7222222222222222,
+   "prec_vs_model": 0.8024691358024691,
+   "f1_swap": 0.6994624846366877,
+   "stab_swap": 0.4086216735950196,
+   "f1_dropout30": 0.6984783798576902,
+   "stab_dropout30": 0.9086343204653621
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.8,
+   "n_rules": 11,
+   "lits": 1.7272727272727273,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.84375,
+   "rec": 0.5454545454545454,
+   "f1": 0.6625766871165644,
+   "fid_acc": 0.708994708994709,
+   "fid_f1": 0.6625766871165644,
+   "prec_vs_model": 0.84375,
+   "f1_swap": 0.6364756475647565,
+   "stab_swap": 0.20561792919516497,
+   "f1_dropout30": 0.5835126052783285,
+   "stab_dropout30": 0.9409297052154195
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.85,
+   "n_rules": 11,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.8709677419354839,
+   "rec": 0.5454545454545454,
+   "f1": 0.6708074534161491,
+   "fid_acc": 0.7195767195767195,
+   "fid_f1": 0.6708074534161491,
+   "prec_vs_model": 0.8709677419354839,
+   "f1_swap": 0.5756111191343974,
+   "stab_swap": 0.20989224518636282,
+   "f1_dropout30": 0.5951364072169442,
+   "stab_dropout30": 0.9300277434206006
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.9,
+   "n_rules": 12,
+   "lits": 2.4166666666666665,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.8653846153846154,
+   "rec": 0.45454545454545453,
+   "f1": 0.5960264900662252,
+   "fid_acc": 0.6772486772486772,
+   "fid_f1": 0.5960264900662252,
+   "prec_vs_model": 0.8653846153846154,
+   "f1_swap": 0.4973737373737374,
+   "stab_swap": 0.0039555410264792415,
+   "f1_dropout30": 0.5095405635866698,
+   "stab_dropout30": 0.9154839713663243
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "theta": 0.95,
+   "n_rules": 6,
+   "lits": 2.1666666666666665,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃accessedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.8461538461538461,
+   "rec": 0.2222222222222222,
+   "f1": 0.352,
+   "fid_acc": 0.5714285714285714,
+   "fid_f1": 0.352,
+   "prec_vs_model": 0.8461538461538461,
+   "f1_swap": 0.44755244755244755,
+   "stab_swap": 0.0,
+   "f1_dropout30": 0.28739487675598,
+   "stab_dropout30": 0.9000872441244203
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.6,
+   "n_rules": 13,
+   "lits": 1.9230769230769231,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃performedAction.CreateFile"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.ModifyProcessVirtualMemoryProtection",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.7849462365591398,
+   "rec": 0.7373737373737373,
+   "f1": 0.7604166666666666,
+   "fid_acc": 0.7566137566137566,
+   "fid_f1": 0.7604166666666666,
+   "prec_vs_model": 0.7849462365591398,
+   "f1_swap": 0.6975300645692563,
+   "stab_swap": 0.3468437957636867,
+   "f1_dropout30": 0.7255764881991963,
+   "stab_dropout30": 0.8695763036980028
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.5,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory"
+    ]
+   ],
+   "prec": 0.8024691358024691,
+   "rec": 0.6565656565656566,
+   "f1": 0.7222222222222222,
+   "fid_acc": 0.7354497354497355,
+   "fid_f1": 0.7222222222222222,
+   "prec_vs_model": 0.8024691358024691,
+   "f1_swap": 0.6975300645692563,
+   "stab_swap": 0.41318485467815697,
+   "f1_dropout30": 0.6984783798576902,
+   "stab_dropout30": 0.8994955148167735
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.8,
+   "n_rules": 15,
+   "lits": 2.1333333333333333,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.EnumerateRegistryKeySubkeys"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateFile"
+    ]
+   ],
+   "prec": 0.8253968253968254,
+   "rec": 0.5252525252525253,
+   "f1": 0.6419753086419753,
+   "fid_acc": 0.6931216931216931,
+   "fid_f1": 0.6419753086419753,
+   "prec_vs_model": 0.8253968253968254,
+   "f1_swap": 0.6385933243659374,
+   "stab_swap": 0.17964375373266464,
+   "f1_dropout30": 0.5564778453442607,
+   "stab_dropout30": 0.9118732678256488
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.85,
+   "n_rules": 13,
+   "lits": 2.1538461538461537,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.WriteToProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ]
+   ],
+   "prec": 0.8245614035087719,
+   "rec": 0.47474747474747475,
+   "f1": 0.6025641025641025,
+   "fid_acc": 0.671957671957672,
+   "fid_f1": 0.6025641025641025,
+   "prec_vs_model": 0.8245614035087719,
+   "f1_swap": 0.4998534119979037,
+   "stab_swap": 0.31001183315998126,
+   "f1_dropout30": 0.5513581319052443,
+   "stab_dropout30": 0.9098191210125007
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.9,
+   "n_rules": 13,
+   "lits": 2.4615384615384617,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues",
+     "∃ran.∃performedAction.GetFunctionAddress"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.8867924528301887,
+   "rec": 0.47474747474747475,
+   "f1": 0.618421052631579,
+   "fid_acc": 0.6931216931216931,
+   "fid_f1": 0.618421052631579,
+   "prec_vs_model": 0.8867924528301887,
+   "f1_swap": 0.41941535315067524,
+   "stab_swap": 0.03330739703288723,
+   "f1_dropout30": 0.5177322930388084,
+   "stab_dropout30": 0.9069550423394591
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "theta": 0.95,
+   "n_rules": 8,
+   "lits": 2.25,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SendDataOnSocket",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ]
+   ],
+   "prec": 0.8666666666666667,
+   "rec": 0.26262626262626265,
+   "f1": 0.40310077519379844,
+   "fid_acc": 0.5925925925925926,
+   "fid_f1": 0.40310077519379844,
+   "prec_vs_model": 0.8666666666666667,
+   "f1_swap": 0.3165534247735162,
+   "stab_swap": 0.1040674603174603,
+   "f1_dropout30": 0.3338618820670965,
+   "stab_dropout30": 0.9221860818328209
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.6,
+   "n_rules": 4,
+   "lits": 1.25,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.8255813953488372,
+   "rec": 0.71,
+   "f1": 0.7634408602150538,
+   "fid_acc": 0.7696335078534031,
+   "fid_f1": 0.7634408602150538,
+   "prec_vs_model": 0.8255813953488372,
+   "f1_swap": 0.7634408602150536,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7463015805557243,
+   "stab_dropout30": 0.9853149710385272
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.7,
+   "n_rules": 5,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.DiskManagement",
+     "∃ran.∃performedAction.DirectoryHandling"
+    ]
+   ],
+   "prec": 0.825,
+   "rec": 0.66,
+   "f1": 0.7333333333333333,
+   "fid_acc": 0.7486910994764397,
+   "fid_f1": 0.7333333333333333,
+   "prec_vs_model": 0.825,
+   "f1_swap": 0.7333333333333333,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.6837222874126443,
+   "stab_dropout30": 0.9636801554831945
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.8,
+   "n_rules": 4,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8450704225352113,
+   "rec": 0.6,
+   "f1": 0.7017543859649122,
+   "fid_acc": 0.7329842931937173,
+   "fid_f1": 0.7017543859649122,
+   "prec_vs_model": 0.8450704225352113,
+   "f1_swap": 0.7017543859649122,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.6325592646347363,
+   "stab_dropout30": 0.9590528519099948
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.85,
+   "n_rules": 6,
+   "lits": 2.8333333333333335,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.WindowHandling",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ]
+   ],
+   "prec": 0.85,
+   "rec": 0.34,
+   "f1": 0.4857142857142857,
+   "fid_acc": 0.6230366492146597,
+   "fid_f1": 0.4857142857142857,
+   "prec_vs_model": 0.85,
+   "f1_swap": 0.4857142857142857,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.4547174912138416,
+   "stab_dropout30": 0.9872983870967742
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.9,
+   "n_rules": 6,
+   "lits": 3.1666666666666665,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.DirectoryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.WindowHandling",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.8421052631578947,
+   "rec": 0.32,
+   "f1": 0.463768115942029,
+   "fid_acc": 0.612565445026178,
+   "fid_f1": 0.463768115942029,
+   "prec_vs_model": 0.8421052631578947,
+   "f1_swap": 0.463768115942029,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.41601799614368346,
+   "stab_dropout30": 0.9783950617283951
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "theta": 0.95,
+   "n_rules": 4,
+   "lits": 3.75,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.DirectoryHandling",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.DirectoryHandling"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.8709677419354839,
+   "rec": 0.27,
+   "f1": 0.4122137404580153,
+   "fid_acc": 0.5968586387434555,
+   "fid_f1": 0.4122137404580153,
+   "prec_vs_model": 0.8709677419354839,
+   "f1_swap": 0.4122137404580153,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.3640524934383202,
+   "stab_dropout30": 0.9953703703703703
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.6,
+   "n_rules": 13,
+   "lits": 1.7692307692307692,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃performedAction.CreateProcessAsUser",
+     "∃ran.∃performedAction.CreateRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues"
+    ]
+   ],
+   "prec": 0.8181818181818182,
+   "rec": 0.72,
+   "f1": 0.7659574468085106,
+   "fid_acc": 0.7696335078534031,
+   "fid_f1": 0.7659574468085106,
+   "prec_vs_model": 0.8181818181818182,
+   "f1_swap": 0.7049394541412423,
+   "stab_swap": 0.3703534438667459,
+   "f1_dropout30": 0.7392868682830814,
+   "stab_dropout30": 0.8857242261227768
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.7,
+   "n_rules": 12,
+   "lits": 1.75,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.ModifyServiceConfiguration"
+    ]
+   ],
+   "prec": 0.7916666666666666,
+   "rec": 0.57,
+   "f1": 0.6627906976744186,
+   "fid_acc": 0.6963350785340314,
+   "fid_f1": 0.6627906976744186,
+   "prec_vs_model": 0.7916666666666666,
+   "f1_swap": 0.6847243015275869,
+   "stab_swap": 0.18492230864284734,
+   "f1_dropout30": 0.6056589573172899,
+   "stab_dropout30": 0.9160338933642803
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.8,
+   "n_rules": 12,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.8208955223880597,
+   "rec": 0.55,
+   "f1": 0.6586826347305389,
+   "fid_acc": 0.7015706806282722,
+   "fid_f1": 0.6586826347305389,
+   "prec_vs_model": 0.8208955223880597,
+   "f1_swap": 0.6813936554725059,
+   "stab_swap": 0.15769193699382378,
+   "f1_dropout30": 0.5948101655881542,
+   "stab_dropout30": 0.9037880530634154
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.85,
+   "n_rules": 10,
+   "lits": 2.1,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃hadChild.Process"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.8153846153846154,
+   "rec": 0.53,
+   "f1": 0.6424242424242425,
+   "fid_acc": 0.6910994764397905,
+   "fid_f1": 0.6424242424242425,
+   "prec_vs_model": 0.8153846153846154,
+   "f1_swap": 0.6748414943078728,
+   "stab_swap": 0.11016452819913335,
+   "f1_dropout30": 0.5808151074999536,
+   "stab_dropout30": 0.9119183902517235
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.9,
+   "n_rules": 12,
+   "lits": 2.75,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateProcessAsUser",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.8148148148148148,
+   "rec": 0.44,
+   "f1": 0.5714285714285714,
+   "fid_acc": 0.6544502617801047,
+   "fid_f1": 0.5714285714285714,
+   "prec_vs_model": 0.8148148148148148,
+   "f1_swap": 0.5854538306550691,
+   "stab_swap": 0.0886926173963211,
+   "f1_dropout30": 0.5045183127374908,
+   "stab_dropout30": 0.8898861441321758
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "theta": 0.95,
+   "n_rules": 5,
+   "lits": 1.8,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.8275862068965517,
+   "rec": 0.24,
+   "f1": 0.37209302325581395,
+   "fid_acc": 0.5759162303664922,
+   "fid_f1": 0.37209302325581395,
+   "prec_vs_model": 0.8275862068965517,
+   "f1_swap": 0.5396941300555759,
+   "stab_swap": 0.0,
+   "f1_dropout30": 0.3135326514555468,
+   "stab_dropout30": 0.9112573099415204
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.6,
+   "n_rules": 13,
+   "lits": 1.8461538461538463,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.OpenMutex"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃performedAction.CreateProcessAsUser",
+     "∃ran.∃performedAction.CreateRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.EnumerateRegistryKeyValues"
+    ]
+   ],
+   "prec": 0.8181818181818182,
+   "rec": 0.72,
+   "f1": 0.7659574468085106,
+   "fid_acc": 0.7696335078534031,
+   "fid_f1": 0.7659574468085106,
+   "prec_vs_model": 0.8181818181818182,
+   "f1_swap": 0.7080263386465878,
+   "stab_swap": 0.3655244703855815,
+   "f1_dropout30": 0.7392868682830814,
+   "stab_dropout30": 0.8649214410973304
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.7,
+   "n_rules": 12,
+   "lits": 1.6666666666666667,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.CreateDirectory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.WriteToFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ]
+   ],
+   "prec": 0.8082191780821918,
+   "rec": 0.59,
+   "f1": 0.6820809248554913,
+   "fid_acc": 0.7120418848167539,
+   "fid_f1": 0.6820809248554913,
+   "prec_vs_model": 0.8082191780821918,
+   "f1_swap": 0.6789277114354514,
+   "stab_swap": 0.1470982021488971,
+   "f1_dropout30": 0.6152811790921007,
+   "stab_dropout30": 0.8991272808981142
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.8,
+   "n_rules": 14,
+   "lits": 2.142857142857143,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ]
+   ],
+   "prec": 0.8208955223880597,
+   "rec": 0.55,
+   "f1": 0.6586826347305389,
+   "fid_acc": 0.7015706806282722,
+   "fid_f1": 0.6586826347305389,
+   "prec_vs_model": 0.8208955223880597,
+   "f1_swap": 0.6786112519748116,
+   "stab_swap": 0.16406296442060747,
+   "f1_dropout30": 0.5961607115646673,
+   "stab_dropout30": 0.8879121558348612
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.85,
+   "n_rules": 12,
+   "lits": 2.3333333333333335,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.SendDataOnSocket"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃hadChild.Process"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.GetDiskAttributes",
+     "∃ran.∃performedAction.ModifyRegistryKey"
+    ]
+   ],
+   "prec": 0.8214285714285714,
+   "rec": 0.46,
+   "f1": 0.5897435897435898,
+   "fid_acc": 0.6649214659685864,
+   "fid_f1": 0.5897435897435898,
+   "prec_vs_model": 0.8214285714285714,
+   "f1_swap": 0.6636386213458955,
+   "stab_swap": 0.15044168455753823,
+   "f1_dropout30": 0.5317926257260895,
+   "stab_dropout30": 0.8754429801030676
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.9,
+   "n_rules": 10,
+   "lits": 2.3,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.SendDataOnSocket"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.OpenEvent",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.OpenEvent"
+    ]
+   ],
+   "prec": 0.8431372549019608,
+   "rec": 0.43,
+   "f1": 0.5695364238410596,
+   "fid_acc": 0.6596858638743456,
+   "fid_f1": 0.5695364238410596,
+   "prec_vs_model": 0.8431372549019608,
+   "f1_swap": 0.4432337005284858,
+   "stab_swap": 0.10188676859632743,
+   "f1_dropout30": 0.5034130189059767,
+   "stab_dropout30": 0.8699306390891358
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "theta": 0.95,
+   "n_rules": 6,
+   "lits": 1.8333333333333333,
+   "rules": [
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.SendDataOnSocket"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKey",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ]
+   ],
+   "prec": 0.8125,
+   "rec": 0.26,
+   "f1": 0.3939393939393939,
+   "fid_acc": 0.581151832460733,
+   "fid_f1": 0.3939393939393939,
+   "prec_vs_model": 0.8125,
+   "f1_swap": 0.4321302169299978,
+   "stab_swap": 0.0,
+   "f1_dropout30": 0.3386243386243386,
+   "stab_dropout30": 0.8937469937469937
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.6,
+   "n_rules": 3,
+   "lits": 1.3333333333333333,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling"
+    ]
+   ],
+   "prec": 0.8311688311688312,
+   "rec": 0.6464646464646465,
+   "f1": 0.7272727272727273,
+   "fid_acc": 0.746031746031746,
+   "fid_f1": 0.7272727272727273,
+   "prec_vs_model": 0.8311688311688312,
+   "f1_swap": 0.7272727272727272,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7175478927203066,
+   "stab_dropout30": 0.9902429311031461
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.7,
+   "n_rules": 3,
+   "lits": 1.6666666666666667,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃hadChild.Process"
+    ]
+   ],
+   "prec": 0.8243243243243243,
+   "rec": 0.6161616161616161,
+   "f1": 0.7052023121387283,
+   "fid_acc": 0.7301587301587301,
+   "fid_f1": 0.7052023121387283,
+   "prec_vs_model": 0.8243243243243243,
+   "f1_swap": 0.7052023121387284,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.7026930142940359,
+   "stab_dropout30": 0.9884562841530053
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.8,
+   "n_rules": 5,
+   "lits": 2.2,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ServiceHandling",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ]
+   ],
+   "prec": 0.8837209302325582,
+   "rec": 0.3838383838383838,
+   "f1": 0.5352112676056338,
+   "fid_acc": 0.6507936507936508,
+   "fid_f1": 0.5352112676056338,
+   "prec_vs_model": 0.8837209302325582,
+   "f1_swap": 0.5352112676056338,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.5247732256422696,
+   "stab_dropout30": 0.9938271604938271
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.85,
+   "n_rules": 5,
+   "lits": 2.4,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ]
+   ],
+   "prec": 0.9230769230769231,
+   "rec": 0.36363636363636365,
+   "f1": 0.5217391304347826,
+   "fid_acc": 0.6507936507936508,
+   "fid_f1": 0.5217391304347826,
+   "prec_vs_model": 0.9230769230769231,
+   "f1_swap": 0.5217391304347826,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.5072992700729927,
+   "stab_dropout30": 0.9883753501400561
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.9,
+   "n_rules": 2,
+   "lits": 2.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.DiskManagement"
+    ]
+   ],
+   "prec": 0.9473684210526315,
+   "rec": 0.18181818181818182,
+   "f1": 0.3050847457627119,
+   "fid_acc": 0.5661375661375662,
+   "fid_f1": 0.3050847457627119,
+   "prec_vs_model": 0.9473684210526315,
+   "f1_swap": 0.3050847457627119,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.27577664159373305,
+   "stab_dropout30": 0.9783333333333334
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "theta": 0.95,
+   "n_rules": 2,
+   "lits": 3.5,
+   "rules": [
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ThreadHandling",
+     "∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+     "∃ran.∃performedAction.LibraryHandling"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ]
+   ],
+   "prec": 1.0,
+   "rec": 0.0707070707070707,
+   "f1": 0.1320754716981132,
+   "fid_acc": 0.5132275132275133,
+   "fid_f1": 0.1320754716981132,
+   "prec_vs_model": 1.0,
+   "f1_swap": 0.1320754716981132,
+   "stab_swap": 1.0,
+   "f1_dropout30": 0.12614555256064688,
+   "stab_dropout30": 1.0
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.6,
+   "n_rules": 12,
+   "lits": 1.9166666666666667,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.OpenMutex",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.7951807228915663,
+   "rec": 0.6666666666666666,
+   "f1": 0.7252747252747253,
+   "fid_acc": 0.7354497354497355,
+   "fid_f1": 0.7252747252747253,
+   "prec_vs_model": 0.7951807228915663,
+   "f1_swap": 0.7168700646087581,
+   "stab_swap": 0.45258947116461407,
+   "f1_dropout30": 0.7033880063713461,
+   "stab_dropout30": 0.9310756725276631
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.7,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ]
+   ],
+   "prec": 0.8205128205128205,
+   "rec": 0.6464646464646465,
+   "f1": 0.7231638418079096,
+   "fid_acc": 0.7407407407407407,
+   "fid_f1": 0.7231638418079096,
+   "prec_vs_model": 0.8205128205128205,
+   "f1_swap": 0.7168700646087581,
+   "stab_swap": 0.528048399687744,
+   "f1_dropout30": 0.6974884874630392,
+   "stab_dropout30": 0.9555364732413912
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.8,
+   "n_rules": 12,
+   "lits": 2.0833333333333335,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.9607843137254902,
+   "rec": 0.494949494949495,
+   "f1": 0.6533333333333333,
+   "fid_acc": 0.7248677248677249,
+   "fid_f1": 0.6533333333333333,
+   "prec_vs_model": 0.9607843137254902,
+   "f1_swap": 0.5892224522659305,
+   "stab_swap": 0.28046685340802985,
+   "f1_dropout30": 0.5840505998956703,
+   "stab_dropout30": 0.9306396624320618
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.85,
+   "n_rules": 13,
+   "lits": 2.3846153846153846,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ReadFromProcessMemory",
+     "∃ran.∃performedAction.SleepProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ]
+   ],
+   "prec": 0.9607843137254902,
+   "rec": 0.494949494949495,
+   "f1": 0.6533333333333333,
+   "fid_acc": 0.7248677248677249,
+   "fid_f1": 0.6533333333333333,
+   "prec_vs_model": 0.9607843137254902,
+   "f1_swap": 0.5844605475040258,
+   "stab_swap": 0.260088813303099,
+   "f1_dropout30": 0.5873665327890679,
+   "stab_dropout30": 0.9272240578529912
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.9,
+   "n_rules": 6,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent",
+     "∃ran.∃performedAction.FindWindow"
+    ]
+   ],
+   "prec": 1.0,
+   "rec": 0.2222222222222222,
+   "f1": 0.36363636363636365,
+   "fid_acc": 0.5925925925925926,
+   "fid_f1": 0.36363636363636365,
+   "prec_vs_model": 1.0,
+   "f1_swap": 0.5222832289713724,
+   "stab_swap": 0.0,
+   "f1_dropout30": 0.2874834144183989,
+   "stab_dropout30": 0.9722222222222223
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "theta": 0.95,
+   "n_rules": 9,
+   "lits": 2.888888888888889,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃accessedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.DiskManagement"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃accessedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread",
+     "∃ran.∃performedAction.GetFunctionAddress"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LibraryHandling",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 1.0,
+   "rec": 0.1919191919191919,
+   "f1": 0.3220338983050847,
+   "fid_acc": 0.5767195767195767,
+   "fid_f1": 0.3220338983050847,
+   "prec_vs_model": 1.0,
+   "f1_swap": 0.4292426755113323,
+   "stab_swap": 0.05796296296296296,
+   "f1_dropout30": 0.29310344827586204,
+   "stab_dropout30": 0.9339246809835045
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.6,
+   "n_rules": 12,
+   "lits": 1.9166666666666667,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateFile"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.OpenMutex",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 0.7951807228915663,
+   "rec": 0.6666666666666666,
+   "f1": 0.7252747252747253,
+   "fid_acc": 0.7354497354497355,
+   "fid_f1": 0.7252747252747253,
+   "prec_vs_model": 0.7951807228915663,
+   "f1_swap": 0.7174681782503499,
+   "stab_swap": 0.46993977252847596,
+   "f1_dropout30": 0.7033880063713461,
+   "stab_dropout30": 0.9310756725276631
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.7,
+   "n_rules": 10,
+   "lits": 1.8,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃performedAction.CloseFile",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillThread"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateFile",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ]
+   ],
+   "prec": 0.8157894736842105,
+   "rec": 0.6262626262626263,
+   "f1": 0.7085714285714285,
+   "fid_acc": 0.7301587301587301,
+   "fid_f1": 0.7085714285714285,
+   "prec_vs_model": 0.8157894736842105,
+   "f1_swap": 0.7111568762054198,
+   "stab_swap": 0.5512980898574119,
+   "f1_dropout30": 0.6873542237095629,
+   "stab_dropout30": 0.9523954477563478
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.8,
+   "n_rules": 16,
+   "lits": 2.1875,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateThread"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey"
+    ],
+    [
+     "∃ran.∃hadChild.Process",
+     "∃ran.∃performedAction.GetFunctionAddress",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.KillProcess",
+     "∃ran.∃performedAction.OpenEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.ModifyProcessVirtualMemoryProtection",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FindFile",
+     "∃ran.∃performedAction.CreateFile",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 0.9615384615384616,
+   "rec": 0.5050505050505051,
+   "f1": 0.6622516556291391,
+   "fid_acc": 0.7301587301587301,
+   "fid_f1": 0.6622516556291391,
+   "prec_vs_model": 0.9615384615384616,
+   "f1_swap": 0.6062792874543065,
+   "stab_swap": 0.27215971858829,
+   "f1_dropout30": 0.5872734436564224,
+   "stab_dropout30": 0.9050989880059648
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.85,
+   "n_rules": 11,
+   "lits": 2.0,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.SleepProcess",
+     "∃ran.∃performedAction.KillProcess"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.OpenEvent"
+    ]
+   ],
+   "prec": 0.9512195121951219,
+   "rec": 0.3939393939393939,
+   "f1": 0.5571428571428572,
+   "fid_acc": 0.671957671957672,
+   "fid_f1": 0.5571428571428572,
+   "prec_vs_model": 0.9512195121951219,
+   "f1_swap": 0.4501611719003024,
+   "stab_swap": 0.11354166666666665,
+   "f1_dropout30": 0.48416289592760187,
+   "stab_dropout30": 0.9238327721661056
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.9,
+   "n_rules": 13,
+   "lits": 2.3846153846153846,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃performedAction.MonitorRegistryKey",
+     "∃ran.∃performedAction.CloseFile"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃openedFile.PublicUserDataFile",
+     "∃ran.∃performedAction.CreateProcessAsUser"
+    ],
+    [
+     "∃ran.∃performedAction.DeleteRegistryKeyValue",
+     "∃ran.∃createdFile.SystemCoreFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.ReadFromFile"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.CreateEvent",
+     "∃ran.∃performedAction.FindWindow"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.CreateEvent"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.KillProcess"
+    ]
+   ],
+   "prec": 1.0,
+   "rec": 0.36363636363636365,
+   "f1": 0.5333333333333333,
+   "fid_acc": 0.6666666666666666,
+   "fid_f1": 0.5333333333333333,
+   "prec_vs_model": 1.0,
+   "f1_swap": 0.45904817861339603,
+   "stab_swap": 0.10047912992357437,
+   "f1_dropout30": 0.4201228878648233,
+   "stab_dropout30": 0.9553509700176367
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "theta": 0.95,
+   "n_rules": 8,
+   "lits": 2.375,
+   "rules": [
+    [
+     "∃ran.∃performedAction.BindAddressToSocket"
+    ],
+    [
+     "∃ran.∃performedAction.GetThreadContext",
+     "∃ran.∃createdFile.PublicUserDataFile"
+    ],
+    [
+     "∃ran.∃performedAction.FreeLibrary",
+     "∃ran.∃performedAction.GetDiskAttributes"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.ReadFromProcessMemory"
+    ],
+    [
+     "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃performedAction.EnumerateProcesses"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.EnumerateProcesses",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ],
+    [
+     "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey",
+     "∃ran.∃openedFile.SystemCoreFile",
+     "∃ran.∃performedAction.AllocateProcessVirtualMemory"
+    ],
+    [
+     "∃ran.∃createdFile.PublicUserDataFile",
+     "∃ran.∃performedAction.ModifyRegistryKey",
+     "∃ran.∃performedAction.LoadLibrary",
+     "∃ran.∃performedAction.MonitorRegistryKey"
+    ]
+   ],
+   "prec": 1.0,
+   "rec": 0.1919191919191919,
+   "f1": 0.3220338983050847,
+   "fid_acc": 0.5767195767195767,
+   "fid_f1": 0.3220338983050847,
+   "prec_vs_model": 1.0,
+   "f1_swap": 0.3838772718389681,
+   "stab_swap": 0.07248677248677249,
+   "f1_dropout30": 0.2730506428201828,
+   "stab_dropout30": 0.9404557656395891
+  }
+ ],
+ "curves": [
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "k": 1,
+   "prec": 0.7916666666666666,
+   "rec": 0.19,
+   "fid_f1": 0.3064516129032258
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "k": 2,
+   "prec": 0.7916666666666666,
+   "rec": 0.57,
+   "fid_f1": 0.6627906976744186
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "k": 3,
+   "prec": 0.7804878048780488,
+   "rec": 0.64,
+   "fid_f1": 0.7032967032967034
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "certified",
+   "k": 4,
+   "prec": 0.7906976744186046,
+   "rec": 0.68,
+   "fid_f1": 0.7311827956989247
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 1,
+   "prec": 0.3333333333333333,
+   "rec": 0.01,
+   "fid_f1": 0.019417475728155338
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 2,
+   "prec": 0.8,
+   "rec": 0.08,
+   "fid_f1": 0.14545454545454545
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 3,
+   "prec": 0.7272727272727273,
+   "rec": 0.08,
+   "fid_f1": 0.14414414414414414
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 4,
+   "prec": 0.7666666666666667,
+   "rec": 0.23,
+   "fid_f1": 0.35384615384615387
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 5,
+   "prec": 0.7735849056603774,
+   "rec": 0.41,
+   "fid_f1": 0.5359477124183006
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 6,
+   "prec": 0.7735849056603774,
+   "rec": 0.41,
+   "fid_f1": 0.5359477124183006
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 7,
+   "prec": 0.7857142857142857,
+   "rec": 0.44,
+   "fid_f1": 0.5641025641025641
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 8,
+   "prec": 0.7796610169491526,
+   "rec": 0.46,
+   "fid_f1": 0.5786163522012578
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 9,
+   "prec": 0.7619047619047619,
+   "rec": 0.48,
+   "fid_f1": 0.588957055214724
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 10,
+   "prec": 0.765625,
+   "rec": 0.49,
+   "fid_f1": 0.5975609756097561
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 11,
+   "prec": 0.7916666666666666,
+   "rec": 0.57,
+   "fid_f1": 0.6627906976744186
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 12,
+   "prec": 0.7837837837837838,
+   "rec": 0.58,
+   "fid_f1": 0.6666666666666666
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 13,
+   "prec": 0.7792207792207793,
+   "rec": 0.6,
+   "fid_f1": 0.6779661016949152
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "lattice",
+   "k": 14,
+   "prec": 0.7857142857142857,
+   "rec": 0.66,
+   "fid_f1": 0.717391304347826
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 1,
+   "prec": 0.3333333333333333,
+   "rec": 0.01,
+   "fid_f1": 0.019417475728155338
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 2,
+   "prec": 0.5,
+   "rec": 0.02,
+   "fid_f1": 0.038461538461538464
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 3,
+   "prec": 0.8,
+   "rec": 0.08,
+   "fid_f1": 0.14545454545454545
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 4,
+   "prec": 0.7666666666666667,
+   "rec": 0.23,
+   "fid_f1": 0.35384615384615387
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 5,
+   "prec": 0.7666666666666667,
+   "rec": 0.23,
+   "fid_f1": 0.35384615384615387
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 6,
+   "prec": 0.7735849056603774,
+   "rec": 0.41,
+   "fid_f1": 0.5359477124183006
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 7,
+   "prec": 0.7857142857142857,
+   "rec": 0.44,
+   "fid_f1": 0.5641025641025641
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 8,
+   "prec": 0.7796610169491526,
+   "rec": 0.46,
+   "fid_f1": 0.5786163522012578
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 9,
+   "prec": 0.7833333333333333,
+   "rec": 0.47,
+   "fid_f1": 0.5875
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 10,
+   "prec": 0.7777777777777778,
+   "rec": 0.49,
+   "fid_f1": 0.6012269938650306
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 11,
+   "prec": 0.7916666666666666,
+   "rec": 0.57,
+   "fid_f1": 0.6627906976744186
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 12,
+   "prec": 0.8026315789473685,
+   "rec": 0.61,
+   "fid_f1": 0.6931818181818182
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 13,
+   "prec": 0.8026315789473685,
+   "rec": 0.61,
+   "fid_f1": 0.6931818181818182
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 14,
+   "prec": 0.7948717948717948,
+   "rec": 0.62,
+   "fid_f1": 0.6966292134831461
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 15,
+   "prec": 0.8,
+   "rec": 0.64,
+   "fid_f1": 0.7111111111111111
+  },
+  {
+   "feats": "dynamic",
+   "fold": 0,
+   "pool": "flat",
+   "k": 16,
+   "prec": 0.7926829268292683,
+   "rec": 0.65,
+   "fid_f1": 0.7142857142857143
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "k": 1,
+   "prec": 0.8181818181818182,
+   "rec": 0.18181818181818182,
+   "fid_f1": 0.2975206611570248
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "k": 2,
+   "prec": 0.7424242424242424,
+   "rec": 0.494949494949495,
+   "fid_f1": 0.593939393939394
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "k": 3,
+   "prec": 0.7530864197530864,
+   "rec": 0.6161616161616161,
+   "fid_f1": 0.6777777777777778
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "certified",
+   "k": 4,
+   "prec": 0.7439024390243902,
+   "rec": 0.6161616161616161,
+   "fid_f1": 0.6740331491712708
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 1,
+   "prec": 0.6,
+   "rec": 0.030303030303030304,
+   "fid_f1": 0.057692307692307696
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 2,
+   "prec": 0.75,
+   "rec": 0.06060606060606061,
+   "fid_f1": 0.11214953271028037
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 3,
+   "prec": 0.7777777777777778,
+   "rec": 0.21212121212121213,
+   "fid_f1": 0.3333333333333333
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 4,
+   "prec": 0.75,
+   "rec": 0.21212121212121213,
+   "fid_f1": 0.33070866141732286
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 5,
+   "prec": 0.7352941176470589,
+   "rec": 0.5050505050505051,
+   "fid_f1": 0.5988023952095808
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 6,
+   "prec": 0.7468354430379747,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6629213483146067
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 7,
+   "prec": 0.75,
+   "rec": 0.6060606060606061,
+   "fid_f1": 0.6703910614525139
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 8,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 9,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "lattice",
+   "k": 10,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 1,
+   "prec": 0.6,
+   "rec": 0.030303030303030304,
+   "fid_f1": 0.057692307692307696
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 2,
+   "prec": 0.75,
+   "rec": 0.06060606060606061,
+   "fid_f1": 0.11214953271028037
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 3,
+   "prec": 0.6666666666666666,
+   "rec": 0.06060606060606061,
+   "fid_f1": 0.1111111111111111
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 4,
+   "prec": 0.75,
+   "rec": 0.21212121212121213,
+   "fid_f1": 0.33070866141732286
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 5,
+   "prec": 0.7352941176470589,
+   "rec": 0.5050505050505051,
+   "fid_f1": 0.5988023952095808
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 6,
+   "prec": 0.7468354430379747,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6629213483146067
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 7,
+   "prec": 0.75,
+   "rec": 0.6060606060606061,
+   "fid_f1": 0.6703910614525139
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 8,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 9,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 1,
+   "pool": "flat",
+   "k": 10,
+   "prec": 0.75,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.6885245901639344
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "k": 1,
+   "prec": 0.8636363636363636,
+   "rec": 0.1919191919191919,
+   "fid_f1": 0.3140495867768595
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "k": 2,
+   "prec": 0.8421052631578947,
+   "rec": 0.32323232323232326,
+   "fid_f1": 0.46715328467153283
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "k": 3,
+   "prec": 0.8615384615384616,
+   "rec": 0.5656565656565656,
+   "fid_f1": 0.6829268292682927
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "certified",
+   "k": 4,
+   "prec": 0.8513513513513513,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.7283236994219653
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 1,
+   "prec": 1.0,
+   "rec": 0.010101010101010102,
+   "fid_f1": 0.02
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 2,
+   "prec": 1.0,
+   "rec": 0.08080808080808081,
+   "fid_f1": 0.14953271028037382
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 3,
+   "prec": 0.6666666666666666,
+   "rec": 0.10101010101010101,
+   "fid_f1": 0.17543859649122806
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 4,
+   "prec": 0.6875,
+   "rec": 0.1111111111111111,
+   "fid_f1": 0.19130434782608696
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 5,
+   "prec": 0.78125,
+   "rec": 0.25252525252525254,
+   "fid_f1": 0.3816793893129771
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 6,
+   "prec": 0.8115942028985508,
+   "rec": 0.5656565656565656,
+   "fid_f1": 0.6666666666666666
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 7,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 8,
+   "prec": 0.8076923076923077,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.711864406779661
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 9,
+   "prec": 0.810126582278481,
+   "rec": 0.6464646464646465,
+   "fid_f1": 0.7191011235955056
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "lattice",
+   "k": 10,
+   "prec": 0.8024691358024691,
+   "rec": 0.6565656565656566,
+   "fid_f1": 0.7222222222222222
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 1,
+   "prec": 1.0,
+   "rec": 0.010101010101010102,
+   "fid_f1": 0.02
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 2,
+   "prec": 1.0,
+   "rec": 0.08080808080808081,
+   "fid_f1": 0.14953271028037382
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 3,
+   "prec": 0.6666666666666666,
+   "rec": 0.10101010101010101,
+   "fid_f1": 0.17543859649122806
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 4,
+   "prec": 0.6875,
+   "rec": 0.1111111111111111,
+   "fid_f1": 0.19130434782608696
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 5,
+   "prec": 0.78125,
+   "rec": 0.25252525252525254,
+   "fid_f1": 0.3816793893129771
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 6,
+   "prec": 0.8115942028985508,
+   "rec": 0.5656565656565656,
+   "fid_f1": 0.6666666666666666
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 7,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 8,
+   "prec": 0.8076923076923077,
+   "rec": 0.6363636363636364,
+   "fid_f1": 0.711864406779661
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 9,
+   "prec": 0.810126582278481,
+   "rec": 0.6464646464646465,
+   "fid_f1": 0.7191011235955056
+  },
+  {
+   "feats": "dynamic",
+   "fold": 2,
+   "pool": "flat",
+   "k": 10,
+   "prec": 0.8024691358024691,
+   "rec": 0.6565656565656566,
+   "fid_f1": 0.7222222222222222
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "k": 1,
+   "prec": 0.8947368421052632,
+   "rec": 0.17,
+   "fid_f1": 0.2857142857142857
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "k": 2,
+   "prec": 0.8235294117647058,
+   "rec": 0.28,
+   "fid_f1": 0.417910447761194
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "k": 3,
+   "prec": 0.8166666666666667,
+   "rec": 0.49,
+   "fid_f1": 0.6125
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "k": 4,
+   "prec": 0.8157894736842105,
+   "rec": 0.62,
+   "fid_f1": 0.7045454545454546
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "certified",
+   "k": 5,
+   "prec": 0.825,
+   "rec": 0.66,
+   "fid_f1": 0.7333333333333333
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 1,
+   "prec": 0.8888888888888888,
+   "rec": 0.08,
+   "fid_f1": 0.14678899082568808
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 2,
+   "prec": 0.7692307692307693,
+   "rec": 0.1,
+   "fid_f1": 0.17699115044247787
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 3,
+   "prec": 0.8148148148148148,
+   "rec": 0.22,
+   "fid_f1": 0.3464566929133858
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 4,
+   "prec": 0.8275862068965517,
+   "rec": 0.24,
+   "fid_f1": 0.37209302325581395
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 5,
+   "prec": 0.7906976744186046,
+   "rec": 0.34,
+   "fid_f1": 0.4755244755244755
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 6,
+   "prec": 0.7916666666666666,
+   "rec": 0.38,
+   "fid_f1": 0.5135135135135135
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 7,
+   "prec": 0.7843137254901961,
+   "rec": 0.4,
+   "fid_f1": 0.5298013245033113
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 8,
+   "prec": 0.8,
+   "rec": 0.52,
+   "fid_f1": 0.6303030303030303
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 9,
+   "prec": 0.803030303030303,
+   "rec": 0.53,
+   "fid_f1": 0.6385542168674698
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 10,
+   "prec": 0.8,
+   "rec": 0.56,
+   "fid_f1": 0.6588235294117647
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 11,
+   "prec": 0.8028169014084507,
+   "rec": 0.57,
+   "fid_f1": 0.6666666666666666
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "lattice",
+   "k": 12,
+   "prec": 0.7916666666666666,
+   "rec": 0.57,
+   "fid_f1": 0.6627906976744186
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 1,
+   "prec": 0.8888888888888888,
+   "rec": 0.08,
+   "fid_f1": 0.14678899082568808
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 2,
+   "prec": 0.7692307692307693,
+   "rec": 0.1,
+   "fid_f1": 0.17699115044247787
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 3,
+   "prec": 0.8148148148148148,
+   "rec": 0.22,
+   "fid_f1": 0.3464566929133858
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 4,
+   "prec": 0.8275862068965517,
+   "rec": 0.24,
+   "fid_f1": 0.37209302325581395
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 5,
+   "prec": 0.7906976744186046,
+   "rec": 0.34,
+   "fid_f1": 0.4755244755244755
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 6,
+   "prec": 0.8043478260869565,
+   "rec": 0.37,
+   "fid_f1": 0.5068493150684932
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 7,
+   "prec": 0.7959183673469388,
+   "rec": 0.39,
+   "fid_f1": 0.5234899328859061
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 8,
+   "prec": 0.7884615384615384,
+   "rec": 0.41,
+   "fid_f1": 0.5394736842105263
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 9,
+   "prec": 0.7924528301886793,
+   "rec": 0.42,
+   "fid_f1": 0.5490196078431373
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 10,
+   "prec": 0.8059701492537313,
+   "rec": 0.54,
+   "fid_f1": 0.6467065868263473
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 11,
+   "prec": 0.8055555555555556,
+   "rec": 0.58,
+   "fid_f1": 0.6744186046511628
+  },
+  {
+   "feats": "dynamic",
+   "fold": 3,
+   "pool": "flat",
+   "k": 12,
+   "prec": 0.8082191780821918,
+   "rec": 0.59,
+   "fid_f1": 0.6820809248554913
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "k": 1,
+   "prec": 0.9375,
+   "rec": 0.15151515151515152,
+   "fid_f1": 0.2608695652173913
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "k": 2,
+   "prec": 0.8142857142857143,
+   "rec": 0.5757575757575758,
+   "fid_f1": 0.6745562130177515
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "certified",
+   "k": 3,
+   "prec": 0.8243243243243243,
+   "rec": 0.6161616161616161,
+   "fid_f1": 0.7052023121387283
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 1,
+   "prec": 0.0,
+   "rec": 0.0,
+   "fid_f1": 0.0
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 2,
+   "prec": 1.0,
+   "rec": 0.10101010101010101,
+   "fid_f1": 0.1834862385321101
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 3,
+   "prec": 0.8169014084507042,
+   "rec": 0.5858585858585859,
+   "fid_f1": 0.6823529411764706
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 4,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 5,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 6,
+   "prec": 0.821917808219178,
+   "rec": 0.6060606060606061,
+   "fid_f1": 0.6976744186046512
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 7,
+   "prec": 0.8133333333333334,
+   "rec": 0.6161616161616161,
+   "fid_f1": 0.7011494252873564
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 8,
+   "prec": 0.8205128205128205,
+   "rec": 0.6464646464646465,
+   "fid_f1": 0.7231638418079096
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 9,
+   "prec": 0.8205128205128205,
+   "rec": 0.6464646464646465,
+   "fid_f1": 0.7231638418079096
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "lattice",
+   "k": 10,
+   "prec": 0.8205128205128205,
+   "rec": 0.6464646464646465,
+   "fid_f1": 0.7231638418079096
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 1,
+   "prec": 0.0,
+   "rec": 0.0,
+   "fid_f1": 0.0
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 2,
+   "prec": 1.0,
+   "rec": 0.10101010101010101,
+   "fid_f1": 0.1834862385321101
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 3,
+   "prec": 1.0,
+   "rec": 0.1111111111111111,
+   "fid_f1": 0.2
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 4,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 5,
+   "prec": 0.8194444444444444,
+   "rec": 0.5959595959595959,
+   "fid_f1": 0.6900584795321637
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 6,
+   "prec": 0.821917808219178,
+   "rec": 0.6060606060606061,
+   "fid_f1": 0.6976744186046512
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 7,
+   "prec": 0.8133333333333334,
+   "rec": 0.6161616161616161,
+   "fid_f1": 0.7011494252873564
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 8,
+   "prec": 0.8157894736842105,
+   "rec": 0.6262626262626263,
+   "fid_f1": 0.7085714285714285
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 9,
+   "prec": 0.8157894736842105,
+   "rec": 0.6262626262626263,
+   "fid_f1": 0.7085714285714285
+  },
+  {
+   "feats": "dynamic",
+   "fold": 4,
+   "pool": "flat",
+   "k": 10,
+   "prec": 0.8157894736842105,
+   "rec": 0.6262626262626263,
+   "fid_f1": 0.7085714285714285
+  }
+ ]
+}

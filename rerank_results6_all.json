@@ -1,0 +1,1001 @@
+{
+ "summary": [
+  {
+   "fold": 0,
+   "n_rules": 16,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 13,
+   "f1_all": 0.8704663212435233
+  },
+  {
+   "fold": 1,
+   "n_rules": 15,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 1,
+   "ranked_useful": 13,
+   "f1_all": 0.7653061224489796
+  },
+  {
+   "fold": 2,
+   "n_rules": 19,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 15,
+   "f1_all": 0.9
+  },
+  {
+   "fold": 3,
+   "n_rules": 19,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 1,
+   "ranked_useful": 14,
+   "f1_all": 0.845360824742268
+  },
+  {
+   "fold": 4,
+   "n_rules": 15,
+   "logically_subsumed": 0,
+   "extensionally_redundant": 0,
+   "below_floor": 0,
+   "ranked_useful": 12,
+   "f1_all": 0.8160919540229885
+  }
+ ],
+ "curves": [
+  {
+   "fold": 0,
+   "k": 1,
+   "prec": 0.9512195121951219,
+   "rec": 0.39,
+   "f1": 0.5531914893617021,
+   "new_test_malware": 39
+  },
+  {
+   "fold": 0,
+   "k": 2,
+   "prec": 0.8870967741935484,
+   "rec": 0.55,
+   "f1": 0.6790123456790124,
+   "new_test_malware": 16
+  },
+  {
+   "fold": 0,
+   "k": 3,
+   "prec": 0.8961038961038961,
+   "rec": 0.69,
+   "f1": 0.7796610169491526,
+   "new_test_malware": 14
+  },
+  {
+   "fold": 0,
+   "k": 4,
+   "prec": 0.9047619047619048,
+   "rec": 0.76,
+   "f1": 0.8260869565217391,
+   "new_test_malware": 7
+  },
+  {
+   "fold": 0,
+   "k": 5,
+   "prec": 0.9069767441860465,
+   "rec": 0.78,
+   "f1": 0.8387096774193549,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 0,
+   "k": 6,
+   "prec": 0.8977272727272727,
+   "rec": 0.79,
+   "f1": 0.8404255319148937,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 0,
+   "k": 7,
+   "prec": 0.9,
+   "rec": 0.81,
+   "f1": 0.8526315789473684,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 0,
+   "k": 8,
+   "prec": 0.9010989010989011,
+   "rec": 0.82,
+   "f1": 0.8586387434554974,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 0,
+   "k": 9,
+   "prec": 0.9010989010989011,
+   "rec": 0.82,
+   "f1": 0.8586387434554974,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 0,
+   "k": 10,
+   "prec": 0.9021739130434783,
+   "rec": 0.83,
+   "f1": 0.8645833333333334,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 0,
+   "k": 11,
+   "prec": 0.9032258064516129,
+   "rec": 0.84,
+   "f1": 0.8704663212435233,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 0,
+   "k": 12,
+   "prec": 0.9032258064516129,
+   "rec": 0.84,
+   "f1": 0.8704663212435233,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 0,
+   "k": 13,
+   "prec": 0.9032258064516129,
+   "rec": 0.84,
+   "f1": 0.8704663212435233,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 1,
+   "prec": 0.9090909090909091,
+   "rec": 0.40404040404040403,
+   "f1": 0.5594405594405595,
+   "new_test_malware": 40
+  },
+  {
+   "fold": 1,
+   "k": 2,
+   "prec": 0.8615384615384616,
+   "rec": 0.5656565656565656,
+   "f1": 0.6829268292682927,
+   "new_test_malware": 16
+  },
+  {
+   "fold": 1,
+   "k": 3,
+   "prec": 0.8507462686567164,
+   "rec": 0.5757575757575758,
+   "f1": 0.6867469879518072,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 1,
+   "k": 4,
+   "prec": 0.8472222222222222,
+   "rec": 0.6161616161616161,
+   "f1": 0.7134502923976608,
+   "new_test_malware": 4
+  },
+  {
+   "fold": 1,
+   "k": 5,
+   "prec": 0.8472222222222222,
+   "rec": 0.6161616161616161,
+   "f1": 0.7134502923976608,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 6,
+   "prec": 0.8493150684931506,
+   "rec": 0.6262626262626263,
+   "f1": 0.7209302325581395,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 1,
+   "k": 7,
+   "prec": 0.8513513513513513,
+   "rec": 0.6363636363636364,
+   "f1": 0.7283236994219653,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 1,
+   "k": 8,
+   "prec": 0.8513513513513513,
+   "rec": 0.6363636363636364,
+   "f1": 0.7283236994219653,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 9,
+   "prec": 0.8533333333333334,
+   "rec": 0.6464646464646465,
+   "f1": 0.735632183908046,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 1,
+   "k": 10,
+   "prec": 0.8571428571428571,
+   "rec": 0.6666666666666666,
+   "f1": 0.75,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 1,
+   "k": 11,
+   "prec": 0.8571428571428571,
+   "rec": 0.6666666666666666,
+   "f1": 0.75,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 12,
+   "prec": 0.8571428571428571,
+   "rec": 0.6666666666666666,
+   "f1": 0.75,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 1,
+   "k": 13,
+   "prec": 0.8571428571428571,
+   "rec": 0.6666666666666666,
+   "f1": 0.75,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 2,
+   "k": 1,
+   "prec": 0.95,
+   "rec": 0.3838383838383838,
+   "f1": 0.5467625899280576,
+   "new_test_malware": 38
+  },
+  {
+   "fold": 2,
+   "k": 2,
+   "prec": 0.9230769230769231,
+   "rec": 0.6060606060606061,
+   "f1": 0.7317073170731707,
+   "new_test_malware": 22
+  },
+  {
+   "fold": 2,
+   "k": 3,
+   "prec": 0.8947368421052632,
+   "rec": 0.6868686868686869,
+   "f1": 0.7771428571428571,
+   "new_test_malware": 8
+  },
+  {
+   "fold": 2,
+   "k": 4,
+   "prec": 0.8765432098765432,
+   "rec": 0.7171717171717171,
+   "f1": 0.7888888888888889,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 2,
+   "k": 5,
+   "prec": 0.8705882352941177,
+   "rec": 0.7474747474747475,
+   "f1": 0.8043478260869565,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 2,
+   "k": 6,
+   "prec": 0.875,
+   "rec": 0.7777777777777778,
+   "f1": 0.8235294117647058,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 2,
+   "k": 7,
+   "prec": 0.8764044943820225,
+   "rec": 0.7878787878787878,
+   "f1": 0.8297872340425532,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 2,
+   "k": 8,
+   "prec": 0.8842105263157894,
+   "rec": 0.8484848484848485,
+   "f1": 0.865979381443299,
+   "new_test_malware": 6
+  },
+  {
+   "fold": 2,
+   "k": 9,
+   "prec": 0.8842105263157894,
+   "rec": 0.8484848484848485,
+   "f1": 0.865979381443299,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 2,
+   "k": 10,
+   "prec": 0.8854166666666666,
+   "rec": 0.8585858585858586,
+   "f1": 0.8717948717948718,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 2,
+   "k": 11,
+   "prec": 0.8877551020408163,
+   "rec": 0.8787878787878788,
+   "f1": 0.883248730964467,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 2,
+   "k": 12,
+   "prec": 0.8888888888888888,
+   "rec": 0.8888888888888888,
+   "f1": 0.8888888888888888,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 2,
+   "k": 13,
+   "prec": 0.89,
+   "rec": 0.898989898989899,
+   "f1": 0.8944723618090452,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 2,
+   "k": 14,
+   "prec": 0.89,
+   "rec": 0.898989898989899,
+   "f1": 0.8944723618090452,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 2,
+   "k": 15,
+   "prec": 0.89,
+   "rec": 0.898989898989899,
+   "f1": 0.8944723618090452,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 1,
+   "prec": 0.95,
+   "rec": 0.38,
+   "f1": 0.5428571428571428,
+   "new_test_malware": 38
+  },
+  {
+   "fold": 3,
+   "k": 2,
+   "prec": 0.9016393442622951,
+   "rec": 0.55,
+   "f1": 0.6832298136645962,
+   "new_test_malware": 17
+  },
+  {
+   "fold": 3,
+   "k": 3,
+   "prec": 0.9054054054054054,
+   "rec": 0.67,
+   "f1": 0.7701149425287356,
+   "new_test_malware": 12
+  },
+  {
+   "fold": 3,
+   "k": 4,
+   "prec": 0.9135802469135802,
+   "rec": 0.74,
+   "f1": 0.8176795580110497,
+   "new_test_malware": 7
+  },
+  {
+   "fold": 3,
+   "k": 5,
+   "prec": 0.9047619047619048,
+   "rec": 0.76,
+   "f1": 0.8260869565217391,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 3,
+   "k": 6,
+   "prec": 0.9047619047619048,
+   "rec": 0.76,
+   "f1": 0.8260869565217391,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 7,
+   "prec": 0.8953488372093024,
+   "rec": 0.77,
+   "f1": 0.8279569892473119,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 3,
+   "k": 8,
+   "prec": 0.8977272727272727,
+   "rec": 0.79,
+   "f1": 0.8404255319148937,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 3,
+   "k": 9,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 3,
+   "k": 10,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 11,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 12,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 13,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 3,
+   "k": 14,
+   "prec": 0.8901098901098901,
+   "rec": 0.81,
+   "f1": 0.8481675392670157,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 4,
+   "k": 1,
+   "prec": 0.9428571428571428,
+   "rec": 0.3333333333333333,
+   "f1": 0.4925373134328358,
+   "new_test_malware": 33
+  },
+  {
+   "fold": 4,
+   "k": 2,
+   "prec": 0.9375,
+   "rec": 0.45454545454545453,
+   "f1": 0.6122448979591837,
+   "new_test_malware": 12
+  },
+  {
+   "fold": 4,
+   "k": 3,
+   "prec": 0.9322033898305084,
+   "rec": 0.5555555555555556,
+   "f1": 0.6962025316455697,
+   "new_test_malware": 10
+  },
+  {
+   "fold": 4,
+   "k": 4,
+   "prec": 0.9393939393939394,
+   "rec": 0.6262626262626263,
+   "f1": 0.7515151515151515,
+   "new_test_malware": 7
+  },
+  {
+   "fold": 4,
+   "k": 5,
+   "prec": 0.9402985074626866,
+   "rec": 0.6363636363636364,
+   "f1": 0.7590361445783133,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 4,
+   "k": 6,
+   "prec": 0.9420289855072463,
+   "rec": 0.6565656565656566,
+   "f1": 0.7738095238095238,
+   "new_test_malware": 2
+  },
+  {
+   "fold": 4,
+   "k": 7,
+   "prec": 0.9428571428571428,
+   "rec": 0.6666666666666666,
+   "f1": 0.7810650887573964,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 4,
+   "k": 8,
+   "prec": 0.9436619718309859,
+   "rec": 0.6767676767676768,
+   "f1": 0.788235294117647,
+   "new_test_malware": 1
+  },
+  {
+   "fold": 4,
+   "k": 9,
+   "prec": 0.9436619718309859,
+   "rec": 0.6767676767676768,
+   "f1": 0.788235294117647,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 4,
+   "k": 10,
+   "prec": 0.9459459459459459,
+   "rec": 0.7070707070707071,
+   "f1": 0.8092485549132948,
+   "new_test_malware": 3
+  },
+  {
+   "fold": 4,
+   "k": 11,
+   "prec": 0.9459459459459459,
+   "rec": 0.7070707070707071,
+   "f1": 0.8092485549132948,
+   "new_test_malware": 0
+  },
+  {
+   "fold": 4,
+   "k": 12,
+   "prec": 0.9459459459459459,
+   "rec": 0.7070707070707071,
+   "f1": 0.8092485549132948,
+   "new_test_malware": 0
+  }
+ ],
+ "ranked": {
+  "0": [
+   {
+    "rank": 1,
+    "rule": "∃performedTechnique.T1571",
+    "train_prec": 0.937,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃performedTechnique.T1518",
+    "train_prec": 0.887,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1057",
+    "train_prec": 0.926,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃performedTechnique.T1204",
+    "train_prec": 0.962,
+    "new_train_malware": null
+   },
+   {
+    "rank": 5,
+    "rule": "∃performedTechnique.T1112 ⊓ ∃ran.∃accessedFile.SystemCoreFile ⊓ ∃ran.∃performedAction.ThreadHandling",
+    "train_prec": 0.894,
+    "new_train_malware": null
+   },
+   {
+    "rank": 6,
+    "rule": "∃performedTechnique.T1119",
+    "train_prec": 0.931,
+    "new_train_malware": null
+   },
+   {
+    "rank": 7,
+    "rule": "∃performedTechnique.T1018",
+    "train_prec": 0.939,
+    "new_train_malware": null
+   },
+   {
+    "rank": 8,
+    "rule": "∃performedTechnique.T1006",
+    "train_prec": 0.893,
+    "new_train_malware": null
+   },
+   {
+    "rank": 9,
+    "rule": "∃performedTechnique.T1132 ⊓ ∃performedTechnique.T1056 ⊓ ∃performedTechnique.TA0002Technique ⊓ ∃ran.∃performedAction.DiskManagement",
+    "train_prec": 0.923,
+    "new_train_malware": null
+   },
+   {
+    "rank": 10,
+    "rule": "∃performedTechnique.T1203",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 11,
+    "rule": "∃performedTechnique.TA0001Technique",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 12,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1016",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 13,
+    "rule": "∃performedTechnique.T1652",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   }
+  ],
+  "1": [
+   {
+    "rank": 1,
+    "rule": "∃performedTechnique.T1571",
+    "train_prec": 0.949,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃performedTechnique.T1518",
+    "train_prec": 0.899,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃performedTechnique.T1204",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃performedTechnique.T1006",
+    "train_prec": 0.967,
+    "new_train_malware": null
+   },
+   {
+    "rank": 5,
+    "rule": "∃ran.∃createdFile.SystemCoreFile ⊓ ∃ran.∃performedAction.ThreadHandling ⊓ ∃performedTechnique.T1112",
+    "train_prec": 0.833,
+    "new_train_malware": null
+   },
+   {
+    "rank": 6,
+    "rule": "∃ran.∃queriedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃ran.∃openedFile.SystemCoreFile",
+    "train_prec": 0.909,
+    "new_train_malware": null
+   },
+   {
+    "rank": 7,
+    "rule": "∃performedTechnique.T1132 ⊓ ∃performedTechnique.T1574",
+    "train_prec": 0.984,
+    "new_train_malware": null
+   },
+   {
+    "rank": 8,
+    "rule": "∃performedTechnique.T1119 ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.977,
+    "new_train_malware": null
+   },
+   {
+    "rank": 9,
+    "rule": "∃performedTechnique.TA0001Technique",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 10,
+    "rule": "∃performedTechnique.T1203",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 11,
+    "rule": "∃performedTechnique.T1565",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 12,
+    "rule": "∃performedTechnique.T1583",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 13,
+    "rule": "∃performedTechnique.T1652",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   }
+  ],
+  "2": [
+   {
+    "rank": 1,
+    "rule": "∃performedTechnique.T1571",
+    "train_prec": 0.938,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃performedTechnique.T1112 ⊓ ∃ran.∃createdFile.PublicUserDataFile ⊓ ∃ran.∃performedAction.ThreadHandling",
+    "train_prec": 0.928,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1057",
+    "train_prec": 0.938,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃performedTechnique.T1548",
+    "train_prec": 0.863,
+    "new_train_malware": null
+   },
+   {
+    "rank": 5,
+    "rule": "∃performedTechnique.T1559 ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.963,
+    "new_train_malware": null
+   },
+   {
+    "rank": 6,
+    "rule": "∃performedTechnique.T1518 ⊓ ∃ran.∃performedAction.ThreadHandling ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.944,
+    "new_train_malware": null
+   },
+   {
+    "rank": 7,
+    "rule": "∃performedTechnique.T1018",
+    "train_prec": 0.889,
+    "new_train_malware": null
+   },
+   {
+    "rank": 8,
+    "rule": "∃performedTechnique.T1204",
+    "train_prec": 0.963,
+    "new_train_malware": null
+   },
+   {
+    "rank": 9,
+    "rule": "∃performedTechnique.T1203",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 10,
+    "rule": "∃performedTechnique.T1132 ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.951,
+    "new_train_malware": null
+   },
+   {
+    "rank": 11,
+    "rule": "∃performedTechnique.T1006",
+    "train_prec": 0.897,
+    "new_train_malware": null
+   },
+   {
+    "rank": 12,
+    "rule": "∃performedTechnique.TA0001Technique",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 13,
+    "rule": "∃performedTechnique.T1112 ⊓ ∃ran.∃openedFile.SystemCoreFile",
+    "train_prec": 0.952,
+    "new_train_malware": null
+   },
+   {
+    "rank": 14,
+    "rule": "∃performedTechnique.T1552",
+    "train_prec": 0.938,
+    "new_train_malware": null
+   },
+   {
+    "rank": 15,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1016",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   }
+  ],
+  "3": [
+   {
+    "rank": 1,
+    "rule": "∃performedTechnique.T1571",
+    "train_prec": 0.938,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃performedTechnique.T1518",
+    "train_prec": 0.874,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1057",
+    "train_prec": 0.902,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃performedTechnique.T1204",
+    "train_prec": 0.961,
+    "new_train_malware": null
+   },
+   {
+    "rank": 5,
+    "rule": "∃performedTechnique.T1559 ⊓ ∃ran.∃performedAction.SynchronizationPrimitivesHandling",
+    "train_prec": 0.963,
+    "new_train_malware": null
+   },
+   {
+    "rank": 6,
+    "rule": "∃performedTechnique.T1112 ⊓ ∃ran.∃openedFile.SystemCoreFile",
+    "train_prec": 0.966,
+    "new_train_malware": null
+   },
+   {
+    "rank": 7,
+    "rule": "∃performedTechnique.T1132 ⊓ ∃performedTechnique.T1007",
+    "train_prec": 0.988,
+    "new_train_malware": null
+   },
+   {
+    "rank": 8,
+    "rule": "∃performedTechnique.T1203",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 9,
+    "rule": "∃performedTechnique.T1006",
+    "train_prec": 0.929,
+    "new_train_malware": null
+   },
+   {
+    "rank": 10,
+    "rule": "∃performedTechnique.T1583",
+    "train_prec": 0.96,
+    "new_train_malware": null
+   },
+   {
+    "rank": 11,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1059",
+    "train_prec": 0.944,
+    "new_train_malware": null
+   },
+   {
+    "rank": 12,
+    "rule": "∃performedTechnique.T1552",
+    "train_prec": 0.966,
+    "new_train_malware": null
+   },
+   {
+    "rank": 13,
+    "rule": "∃performedTechnique.TA0001Technique",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 14,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1016",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   }
+  ],
+  "4": [
+   {
+    "rank": 1,
+    "rule": "∃performedTechnique.T1571",
+    "train_prec": 0.939,
+    "new_train_malware": null
+   },
+   {
+    "rank": 2,
+    "rule": "∃performedTechnique.T1518",
+    "train_prec": 0.867,
+    "new_train_malware": null
+   },
+   {
+    "rank": 3,
+    "rule": "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1057",
+    "train_prec": 0.91,
+    "new_train_malware": null
+   },
+   {
+    "rank": 4,
+    "rule": "∃performedTechnique.T1204",
+    "train_prec": 0.965,
+    "new_train_malware": null
+   },
+   {
+    "rank": 5,
+    "rule": "∃performedTechnique.T1018",
+    "train_prec": 0.92,
+    "new_train_malware": null
+   },
+   {
+    "rank": 6,
+    "rule": "∃performedTechnique.T1559 ⊓ ∃ran.∃performedAction.Networking",
+    "train_prec": 0.946,
+    "new_train_malware": null
+   },
+   {
+    "rank": 7,
+    "rule": "∃performedTechnique.T1203",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 8,
+    "rule": "∃performedTechnique.T1006",
+    "train_prec": 0.909,
+    "new_train_malware": null
+   },
+   {
+    "rank": 9,
+    "rule": "∃performedTechnique.T1583",
+    "train_prec": 0.966,
+    "new_train_malware": null
+   },
+   {
+    "rank": 10,
+    "rule": "∃ran.∃openedFile.SystemCoreFile ⊓ ∃performedTechnique.T1112",
+    "train_prec": 0.962,
+    "new_train_malware": null
+   },
+   {
+    "rank": 11,
+    "rule": "∃performedTechnique.TA0001Technique",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   },
+   {
+    "rank": 12,
+    "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1016",
+    "train_prec": 1.0,
+    "new_train_malware": null
+   }
+  ]
+ }
+}

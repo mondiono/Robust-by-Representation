@@ -1,0 +1,106 @@
+[
+ {
+  "rank": 1,
+  "rule": "∃performedTechnique.T1571",
+  "train_prec": 0.937,
+  "test_fires": 41,
+  "test_prec": 0.9512195121951219,
+  "new_test_malware": 39
+ },
+ {
+  "rank": 2,
+  "rule": "∃performedTechnique.T1518",
+  "train_prec": 0.887,
+  "test_fires": 42,
+  "test_prec": 0.8571428571428571,
+  "new_test_malware": 16
+ },
+ {
+  "rank": 3,
+  "rule": "∃ran.∃accessedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1057",
+  "train_prec": 0.926,
+  "test_fires": 28,
+  "test_prec": 0.8928571428571429,
+  "new_test_malware": 14
+ },
+ {
+  "rank": 4,
+  "rule": "∃performedTechnique.T1204",
+  "train_prec": 0.962,
+  "test_fires": 15,
+  "test_prec": 1.0,
+  "new_test_malware": 7
+ },
+ {
+  "rank": 5,
+  "rule": "∃performedTechnique.T1112 ⊓ ∃ran.∃accessedFile.SystemCoreFile ⊓ ∃ran.∃performedAction.ThreadHandling",
+  "train_prec": 0.894,
+  "test_fires": 9,
+  "test_prec": 0.8888888888888888,
+  "new_test_malware": 2
+ },
+ {
+  "rank": 6,
+  "rule": "∃performedTechnique.T1119",
+  "train_prec": 0.931,
+  "test_fires": 16,
+  "test_prec": 0.875,
+  "new_test_malware": 1
+ },
+ {
+  "rank": 7,
+  "rule": "∃performedTechnique.T1018",
+  "train_prec": 0.939,
+  "test_fires": 21,
+  "test_prec": 0.8571428571428571,
+  "new_test_malware": 2
+ },
+ {
+  "rank": 8,
+  "rule": "∃performedTechnique.T1006",
+  "train_prec": 0.893,
+  "test_fires": 9,
+  "test_prec": 1.0,
+  "new_test_malware": 1
+ },
+ {
+  "rank": 9,
+  "rule": "∃performedTechnique.T1132 ⊓ ∃performedTechnique.T1056 ⊓ ∃performedTechnique.TA0002Technique ⊓ ∃ran.∃performedAction.DiskManagement",
+  "train_prec": 0.923,
+  "test_fires": 13,
+  "test_prec": 1.0,
+  "new_test_malware": 0
+ },
+ {
+  "rank": 10,
+  "rule": "∃performedTechnique.T1203",
+  "train_prec": 1.0,
+  "test_fires": 6,
+  "test_prec": 1.0,
+  "new_test_malware": 1
+ },
+ {
+  "rank": 11,
+  "rule": "∃performedTechnique.TA0001Technique",
+  "train_prec": 1.0,
+  "test_fires": 2,
+  "test_prec": 1.0,
+  "new_test_malware": 1
+ },
+ {
+  "rank": 12,
+  "rule": "∃ran.∃openedRegistryKey.ExecutionHijackingRegistryKey ⊓ ∃performedTechnique.T1016",
+  "train_prec": 1.0,
+  "test_fires": 2,
+  "test_prec": 1.0,
+  "new_test_malware": 0
+ },
+ {
+  "rank": 13,
+  "rule": "∃performedTechnique.T1652",
+  "train_prec": 1.0,
+  "test_fires": 5,
+  "test_prec": 1.0,
+  "new_test_malware": 0
+ }
+]
